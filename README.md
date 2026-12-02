@@ -39,9 +39,9 @@ Oyun dosyalarını bozmadan, RPF arşivlerine dokunmadan çalışan **Runtime-Ho
 </table>
 
 <p align="center">
-  <a href="assets/screenshots/ps5-gta6-tr.jpg"><img src="assets/screenshots/ps5-gta6-tr.jpg" alt="PS5 oyun içi Türkçe yama ekran görüntüsü" width="100%"></a>
+  <a href="assets/screenshots/ps5-gta6-tr.jpg"><img src="assets/screenshots/ps5-gta6-tr.jpg" alt="PS5 harita ekranı - Türkçe yama" width="100%"></a>
 </p>
-<p align="center"><sub><b>Oyun içi görev ekranı</b> · PS5 · Türkçe yama</sub></p>
+<p align="center"><sub><b>Harita ekranı</b> · PS5 · Türkçe yama</sub></p>
 
 <p align="center"><sub>PS5 · <code>PPSA38500</code> · <code>v01.002.001</code></sub></p>
 
